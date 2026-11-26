@@ -64,6 +64,12 @@ Introduce un número o ADIOS
 75
 Acierto en: 18 intentos
 Introduce un número o ADIOS
+
+<img width="1419" height="913" alt="Imagen pegada" src="https://github.com/user-attachments/assets/cd7273d6-da6b-4f71-850f-caae95c3e269" />
+
+<img width="1175" height="158" alt="Imagen pegada (2)" src="https://github.com/user-attachments/assets/ae43ee7b-0bf1-4788-89d5-7008895b8926" />
+
+
 ## PROBANDO NC, TERMINAL LINUX
 edwyn@edwyn-HP-Pavilion-Notebook-15-bc5xxx:~$ nc localhost 6666
 30
@@ -90,5 +96,8 @@ MENOR
 Acierto en: 8 intentos
 ^C
 edwyn@edwyn-HP-Pavilion-Notebook-15-bc5xxx:~$ 
+
+<img width="558" height="452" alt="Imagen pegada" src="https://github.com/user-attachments/assets/82254809-fe85-42c0-8225-adc947239aed" />
+
 
 
